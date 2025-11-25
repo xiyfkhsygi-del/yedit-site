@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Yedit - WW2 German Army Historical Archive</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A historical archive documenting the organization, equipment, operations, and context of the German Army during World War II for research and educational purposes." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Noto Sans", sans-serif;
+      background-color: #111;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    a { color: #d0ff8f; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      background: linear-gradient(to bottom, #000000aa, #000000ee),
+        url("banner.jpg") center/cover no-repeat;
+      padding: 80px 16px 100px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.8rem; letter-spacing: 0.08em; margin-bottom: 12px; }
+    header p { max-width: 680px; margin: 0 auto 24px; color: #d0d0d0; }
+
+    .btn-group {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid #d0ff8f55;
+      background: #111;
+      color: #d0ff8f;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s, border-color 0.2s;
+    }
+
+    .btn:hover {
+      background: #d0ff8f22;
+      transform: translateY(-1px);
+      border-color: #d0ff8faa;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #141414ee;
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid #333;
+    }
+
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px;
+    }
+
+    .nav-title { font-weight: 600; letter-spacing: 0.06em; font-size: 0.95rem; }
+    .nav-links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.9rem; }
+
+    main { max-width: 1000px; margin: 32px auto 60px; padding: 0 16px; }
+
+    section {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    h2 { font-size: 1.6rem; margin-bottom: 12px; border-left: 4px solid #d0ff8f; padding-left: 10px; }
+    h3 { font-size: 1.2rem; margin-top: 18px; margin-bottom: 8px; color: #f0f0f0; }
+    p { margin-bottom: 8px; color: #dddddd; }
+
+    ul { margin: 4px 0 12px 18px; }
+    li { margin-bottom: 4px; }
+
+    .notice-box {
+      border: 1px solid #ffb34799;
+      background: #2b1c0099;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .card {
+      border-radius: 10px;
+      border: 1px solid #333;
+      padding: 14px 16px;
+      background: #181818;
+    }
+
+    footer {
+      border-top: 1px solid #333;
+      padding: 18px 16px 24px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #777;
+      background: #101010;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Yedit</h1>
+    <p class="tagline">A Non-Commercial Historical Archive on the German Army of WWII</p>
+    <p>
+      Yedit documents the organization, equipment, strategies, and major battles of the German Army during World War II.
+      This archive is intended <strong>strictly for educational and research purposes</strong> and does not glorify
+      any ideology, regime, or conflict.
+    </p>
+
+    <div class="btn-group">
+      <a class="btn" href="#overview">Overview</a>
+      <a class="btn" href="#equipment">Equipment</a>
+      <a class="btn" href="#community">Community</a>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-title">Yedit · WW2 German Army Archive</div>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#organization">Organization</a>
+        <a href="#equipment">Equipment</a>
+        <a href="#operations">Operations</a>
+        <a href="#archive">Archive</a>
+        <a href="#rules">Rules</a>
+        <a href="#community">Community</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Overview -->
+    <section id="overview">
+      <h2>Overview of WWII and the German Army</h2>
+      <p>
+        World War II (1939–1945) was the deadliest and most widespread conflict in human history.  
+        Germany, under a totalitarian regime, initiated the war and rapidly occupied much of Europe before
+        facing defeat due to logistical limitations, Allied counterattacks, and internal collapse.
+      </p>
+
+      <h3>Major Historical Phases</h3>
+      <ul>
+        <li>1939 – Invasion of Poland and outbreak of WWII</li>
+        <li>Rapid early victories in Western and Northern Europe</li>
+        <li>Operation Barbarossa and the expansion of the Eastern Front</li>
+        <li>Turning points: Stalingrad, North Africa, and Normandy</li>
+        <li>1945 – Fall of Berlin and Germany’s defeat</li>
+      </ul>
+    </section>
+
+    <!-- Organization -->
+    <section id="organization">
+      <h2>Army Organization</h2>
+      <p>
+        The German military was divided into the Army (Heer), Air Force (Luftwaffe), and Navy (Kriegsmarine).
+        Each branch operated multiple corps, divisions, regiments, and battalions.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Heer (Army)</h3>
+          <p>Main ground force conducting operations across Europe and North Africa.</p>
+        </div>
+
+        <div class="card">
+          <h3>Luftwaffe (Air Force)</h3>
+          <p>Responsible for air superiority, bombing missions, and close air support.</p>
+        </div>
+
+        <div class="card">
+          <h3>Kriegsmarine (Navy)</h3>
+          <p>Operated surface ships and U-boats, engaging in the Battle of the Atlantic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipment -->
+    <section id="equipment">
+      <h2>Equipment & Weapons</h2>
+      <p>
+        Below are notable weapons and vehicles used by the German Army,
+        described from a historical and technical perspective.
+      </p>
+
+      <h3>Infantry Weapons</h3>
+      <ul>
+        <li>Karabiner 98k – Standard bolt-action rifle</li>
+        <li>MP 40 – Submachine gun used by armored and assault units</li>
+        <li>Gewehr 43 – Semi-automatic rifle produced in limited numbers</li>
+      </ul>
+
+      <h3>Machine Guns</h3>
+      <ul>
+        <li>MG 34 – Versatile multi-purpose machine gun</li>
+        <li>MG 42 – High-rate-of-fire machine gun, influential in later designs</li>
+      </ul>
+
+      <h3>Tanks</h3>
+      <ul>
+        <li>Panzer III / IV – Early and mid-war main battle tanks</li>
+        <li>Panther – Powerful medium tank balancing mobility and firepower</li>
+        <li>Tiger I / II – Heavily armored heavy tanks with strong guns</li>
+      </ul>
+    </section>
+
+    <!-- Operations -->
+    <section id="operations">
+      <h2>Major Operations</h2>
+      <p>A selection of historically significant operations and battles:</p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Operation Barbarossa</h3>
+          <p>German invasion of the Soviet Union in 1941.</p>
+        </div>
+
+        <div class="card">
+          <h3>Battle of Stalingrad</h3>
+          <p>A pivotal turning point resulting in the destruction of the German 6th Army.</p>
+        </div>
+
+        <div class="card">
+          <h3>North African Campaign</h3>
+          <p>Korps engagements in Libya, Egypt, and Tunisia under supply limitations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Archive -->
+    <section id="archive">
+      <h2>Photo & Document Archive</h2>
+      <p>
+        This section contains historical photos, maps, and documents.  
+        All materials should include source information when available.
+      </p>
+
+      <ul>
+        <li>Eastern Front photos (1941–1943) – National Archives sources</li>
+        <li>Command structure diagrams – referenced from historical publications</li>
+      </ul>
+
+      <p>External folder (example):  
+        <a href="#" target="_blank">Google Drive Archive Folder</a>
+      </p>
+    </section>
+
+    <!-- Rules -->
+    <section id="rules">
+      <h2>Community Rules</h2>
+      <div class="notice-box">
+        <strong>Important:</strong>  
+        This archive is strictly for research and historical documentation.  
+        Hate speech, propaganda, or glorification of any extremist ideology is prohibited.
+      </div>
+
+      <ul>
+        <li>Educational & research purpose only.</li>
+        <li>No political propaganda or extremist symbols.</li>
+        <li>Provide sources when uploading materials.</li>
+        <li>No harassment, hate speech, or historical denial.</li>
+        <li>Keep discussions respectful and fact-based.</li>
+      </ul>
+    </section>
+
+    <!-- Community -->
+    <section id="community">
+      <h2>Join the Community</h2>
+      <p>Discussions and research contributions take place in the external community board.</p>
+      <div class="btn-group">
+        <a class="btn" href="https://groups.google.com/g/yedit-community" target="_blank">
+          Go to Yedit Community
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Yedit · WW2 German Army Archive · Educational & Research Purpose Only <br />
+    © <span id="year"></span> Yedit
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
